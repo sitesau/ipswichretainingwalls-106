@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1196,
+  "structure": "umbrella",
+  "slug": "ipswichretainingwalls-106",
+  "project": "retaining-wall-builders-ipswich-myths-ec1e030fae23ee7d464e46dc4",
+  "parent_t1_ref": "ipswichretainingwalls-152",
+  "node_role": "feeder",
+  "money_target": "ipswichretainingwalls.com",
+  "primary_kw": "retaining wall builders ipswich myths",
+  "intended_url": "https://sites-e470-2.web.app/retaining-wall-builders-ipswich-myths-ec1e030fae23ee7d464e46dc4/",
+  "tier": "T2",
+  "writeback_nonce": "fa61f956e1bc131c",
+  "links": [
+    {
+      "target_url": "http://retaining-wall-builders-ipswich-planning-guide-0e295b712199e543.s3-website-ap-southeast-2.amazonaws.com/index.html",
+      "anchor": "http://retaining-wall-builders-ipswich-planning-guide-0e295b712199e543.s3-website-ap-southeast-2.amazonaws.com/index.html",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "url"
+    }
+  ]
+}
